@@ -1,0 +1,98 @@
+
+.header .nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1px 3px -2px black;
+    padding: 15px 70px;
+}
+
+.header .nav .logo, .nav_right{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header .nav .logo img{
+    width: 45px;
+}
+
+.header .nav .logo p{
+    color: #171717;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.header .nav ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 40px;
+    color: #626262;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.header .nav ul li Link{
+    text-decoration: none;
+}
+
+.header .nav ul li{
+    font-weight: 350;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    cursor: pointer;
+}
+
+.header .nav ul li hr{
+    border: none;
+    width: 80%;
+    height: 3px;
+    border-radius: 10px;
+    background: #FF4141;
+}
+
+.header .nav button{
+    width: 130px;
+    height: 45px;
+    outline: none;
+    border: 1px solid #7a7a7a;
+    border-radius: 75px;
+    color: #515151;
+    font-size: 20px;
+    font-weight: 400;
+    background: white;
+    cursor: pointer;
+}
+
+.header .nav button:active{
+    background: #f3f3f3;
+}
+
+.nav_right img{
+    width: 35px;
+}
+
+
+.cart{
+    position: relative;
+}
+
+.nav-cart-count{
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: -6px;
+    right: -10px;
+    font-size: 14px;
+    background: red;
+    color: white;
+}
+
